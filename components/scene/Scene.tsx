@@ -8,6 +8,7 @@ import Bubbles from './Bubbles'
 import LightShafts from './LightShafts'
 import CausticFloor from './CausticFloor'
 import Fish from './Fish'
+import ProjectPanels from './ProjectPanels'
 
 const FOG_COLOR   = '#04101A'
 const FOG_DENSITY = 0.035
@@ -81,6 +82,7 @@ export default function Scene() {
       <Fish startT={0.00} speed={0.038} scale={0.90} />
       <Fish startT={0.35} speed={0.042} scale={1.00} />
       <Fish startT={0.68} speed={0.034} scale={0.80} />
+      <ProjectPanels />
     </Canvas>
   )
 }
