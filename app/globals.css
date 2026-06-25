@@ -3,25 +3,40 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-ink: #04101A;
+  --color-abyss: #071C2C;
+  --color-foam: #EAF3F1;
+  --color-coral: #E2784A;
+  --color-glow: #8FD3E8;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  /* background owned by the WebGL canvas; keep ink as pre-canvas flash guard */
+  background-color: var(--color-ink);
+  color: var(--color-foam);
+  font-family: var(--font-space-grotesk), sans-serif;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+/* Scroll cue line animation */
+@keyframes scroll-line {
+  0% {
+    transform: translateY(-100%);
+    opacity: 1;
   }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+
+.animate-scroll-line {
+  animation: scroll-line 2s ease-in-out infinite;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
 }

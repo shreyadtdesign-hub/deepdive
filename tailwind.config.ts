@@ -9,8 +9,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        ink: '#04101A',
+        abyss: '#071C2C',
+        foam: '#EAF3F1',
+        coral: '#E2784A',
+        glow: '#8FD3E8',
+      },
+      fontFamily: {
+        display: ['var(--font-fraunces)', 'serif'],
+        ui: ['var(--font-space-grotesk)', 'sans-serif'],
       },
     },
   },
